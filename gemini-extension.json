@@ -1,6 +1,6 @@
 {
   "name": "harbor",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Work on your Shopify store from Gemini CLI: products, stock, orders, sales, discounts and pages. By default you see the old and new values before a change is saved, and most changes can be undone. Needs the Harbor app in the store, which has a free plan. Not affiliated with Shopify or Google.",
   "mcpServers": {
     "harbor": {

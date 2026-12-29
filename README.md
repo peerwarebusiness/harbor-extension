@@ -36,10 +36,16 @@ gemini mcp add --scope user --transport http harbor <address from Harbor's Home 
 
 ## What it adds
 
-The connection to Harbor, and seven skills for everyday store work. Gemini CLI uses a skill when your request fits it.
+The connection to Harbor, and thirteen skills for everyday store work. Gemini CLI uses a skill when your request fits it.
 
 | Skill | What it does | Changes the store |
 | --- | --- | --- |
+| `bulk-price-change` | Raises, lowers or rounds many prices at once, or takes a price list | Yes. It shows you the changes first |
+| `discount-codes` | Lists the codes and how often each was used, creates one, or switches old ones off | Only if you ask for a change |
+| `inventory-update` | Takes a stock count or a delivery and updates the quantities | Yes. It shows you the changes first |
+| `sales-report` | Reports any period in the last 60 days next to the one before | No |
+| `open-orders` | Lists what still has to be shipped or paid, oldest first | Only if you ask for a tag |
+| `blog-post-writer` | Writes a post from your own products and keeps it as a hidden draft | Yes. It shows you the post first |
 | `store-checkup` | Finds missing descriptions, weak search titles, images without alt text and sold-out products | Only if you accept a suggested fix |
 | `seo-tune-up` | Writes search titles and descriptions where they are missing or too long | Yes. It shows you the changes first |
 | `product-descriptions` | Rewrites descriptions in one tone and keeps the facts | Yes. It shows you the changes first |
@@ -48,7 +54,7 @@ The connection to Harbor, and seven skills for everyday store work. Gemini CLI u
 | `weekly-sales-brief` | Compares the last seven complete days with the week before | No |
 | `plan-a-sale` | Prepares lower prices or a discount code, and says how to end the sale | Yes. It shows you the changes first |
 
-The extension is these seven text instructions and one connection, to `https://harbor.peerware.site/mcp`. It runs no code on
+The extension is these thirteen text instructions and one connection, to `https://harbor.peerware.site/mcp`. It runs no code on
 your computer and connects to nothing else. Gemini's requests go to Harbor, which carries them out in your Shopify store.
 The [privacy policy](https://harbor.peerware.site/privacy) says what Harbor stores, and for how long.
 
